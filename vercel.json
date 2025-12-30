@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "server.js"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
+```
+
+---
+
+## ✅ CHECKLIST DE SALVAMENTO
+
+Depois de copiar e salvar os 3 arquivos:
+
+**📁 Sua pasta `transit-backend` deve ter:**
+```
+transit-backend/
+├── server.js       ✅ (271 linhas)
+├── package.json    ✅ (23 linhas)
+└── vercel.json     ✅ (17 linhas)
